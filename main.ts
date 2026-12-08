@@ -13,7 +13,7 @@ const pitchLines: string[] = [
   "Why replay: Each traveler brings a different object from a different year, and the price you set decides which future walks through your door next.",
 ];
 
-// Join the lines with newlines and close the file with a single trailing newline.
+// Stitch the lines together, then add one newline at the end so the file closes cleanly.
 const entryText: string = pitchLines.join("\n") + "\n";
 
 mkdirSync("/output", { recursive: true });
